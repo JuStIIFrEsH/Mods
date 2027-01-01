@@ -7,6 +7,6 @@ Source and local development are maintained separately in `JuStIIFrEsH/Mods-Dev`
 Current deploy packages:
 
 - [FreshCommands](./Valheim/FreshCommands/FreshCommands-3.1.3.zip)
-- [FreshDedicatedStorage](./Valheim/FreshDedicatedStorage/FreshDedicatedStorage-2.4.4.zip)
+- [FreshDedicatedStorage](./Valheim/FreshDedicatedStorage/FreshDedicatedStorage-2.4.5.zip)
 
 Project site: https://justiifresh.com/valheim/
